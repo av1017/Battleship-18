@@ -1,37 +1,68 @@
-## Welcome to GitHub Pages
+# Battleship-18
 
-You can use the [editor on GitHub](https://github.com/av1017/Battleship-18/edit/master/README.md) to maintain and preview the content for your website in Markdown files.
+A Java implementation of the classic Battleship board game.
 
-Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
+## About
 
-### Markdown
+Battleship is a strategic guessing game typically played between two players. Each player has a fleet of ships positioned on a grid, and players take turns calling out coordinates to try to "hit" and sink their opponent's ships.
 
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
+## Project Status
 
-```markdown
-Syntax highlighted code block
+This project is currently in early development. The foundation for ship classes is being built.
 
-# Header 1
-## Header 2
-### Header 3
+## Current Implementation
 
-- Bulleted
-- List
+### Ship Classes
 
-1. Numbered
-2. List
+- **Carrier** (`Carrier.java`) - The largest ship in the fleet with dimensions 1 x 5
 
-**Bold** and _Italic_ and `Code` text
+## Game Rules
 
-[Link](url) and ![Image](src)
+In the traditional Battleship game:
+- Each player has a fleet of ships of varying sizes
+- Ships are placed on a grid (typically 10x10)
+- Players take turns guessing coordinates to attack
+- The goal is to sink all of the opponent's ships before they sink yours
+
+### Standard Ship Fleet
+
+- **Carrier** - 5 spaces
+- **Battleship** - 4 spaces
+- **Cruiser** - 3 spaces
+- **Submarine** - 3 spaces
+- **Destroyer** - 2 spaces
+
+## Getting Started
+
+### Prerequisites
+
+- Java Development Kit (JDK) 8 or higher
+- A Java IDE or text editor
+
+### Running the Game
+
+```bash
+# Compile Java files
+javac *.java
+
+# Run the main game (to be implemented)
+java Battleship
 ```
 
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
+## Development
 
-### Jekyll Themes
+This project is under active development. Future implementations will include:
+- Complete ship class implementations
+- Game board representation
+- Player turn management
+- Hit/miss detection
+- Win condition checking
+- User interface (console-based or graphical)
 
-Your Pages site will use the layout and styles from the Jekyll theme you have selected in your [repository settings](https://github.com/av1017/Battleship-18/settings). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
+## Contributing
 
-### Support or Contact
+Contributions are welcome! Feel free to submit issues or pull requests.
 
-Having trouble with Pages? Check out our [documentation](https://help.github.com/categories/github-pages-basics/) or [contact support](https://github.com/contact) and we’ll help you sort it out.
+## License
+
+This project is open source and available for educational purposes.
